@@ -58,11 +58,11 @@ Extraits de [**sysadmin-lab**](https://github.com/jenov-i/sysadmin-lab), mon dé
 
 | Année | Parcours | Établissement / émetteur | Statut |
 |---|---|---|---|
+| Depuis début 2026 | Akamai Network Engineering Professional Certificate | Akamai · Coursera | En cours |
 | 2026 — en cours | Master 1 Cybersécurité | CFI-CIRAS | En cours |
-| 2025 | Licence pro Administration Systèmes & Réseaux | ESGAE | Obtenue |
-| — | CCNA 200-301 | iCONNECT | Formation validée |
-| — | Google IT Support Professional Certificate | Google / Coursera | Obtenue |
-| — | Akamai Network Engineering Professional Certificate | Coursera | En cours |
+| 2025 | [Licence pro Administration Systèmes & Réseaux](https://jenov-i.github.io/assets/docs/Licence_ASR_ESGAE_2025.pdf) | ESGAE | Obtenue |
+| 2025 | CCNA 200-301 | iCONNECT | Formation validée |
+| 2025 | [Google IT Support Professional Certificate](https://jenov-i.github.io/assets/docs/Google_IT_Support_Coursera_2025.pdf) | Google · Coursera | Obtenue |
 
 ## Me contacter
 
