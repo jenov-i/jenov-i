@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="8" viewBox="0 0 1280 8" role="img" aria-label="Palette orange : du jaune à l'orange foncé">
+  <rect x="0" y="0" width="156" height="8" rx="4" fill="#F7BC40"/>
+  <rect x="160" y="0" width="156" height="8" rx="4" fill="#F4A338"/>
+  <rect x="320" y="0" width="156" height="8" rx="4" fill="#EE8C2F"/>
+  <rect x="480" y="0" width="156" height="8" rx="4" fill="#E37229"/>
+  <rect x="640" y="0" width="156" height="8" rx="4" fill="#D65A27"/>
+  <rect x="800" y="0" width="156" height="8" rx="4" fill="#C23C25"/>
+  <rect x="960" y="0" width="156" height="8" rx="4" fill="#97221F"/>
+  <rect x="1120" y="0" width="156" height="8" rx="4" fill="#5E1216"/>
+</svg>
