@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/jenovi-dandou"><img src="https://img.shields.io/badge/LinkedIn-jenovi--dandou-E37229?style=flat-square&logo=linkedin&logoColor=F3E5BB&labelColor=5E1216" alt="LinkedIn"></a>
   <a href="mailto:dandoujenovi@gmail.com"><img src="https://img.shields.io/badge/Email-dandoujenovi@gmail.com-D65A27?style=flat-square&logo=gmail&logoColor=F3E5BB&labelColor=5E1216" alt="Email"></a>
-  <a href="https://jenov-i.github.io"><img src="https://img.shields.io/badge/Portfolio-jenov--i.github.io-F4A338?style=flat-square&logo=githubpages&logoColor=5E1216&labelColor=5E1216" alt="Portfolio"></a>
+  <a href="https://jenov-i.github.io/portfolio-dandou"><img src="https://img.shields.io/badge/Portfolio-jenov--i.github.io-F4A338?style=flat-square&logo=githubpages&logoColor=5E1216&labelColor=5E1216" alt="Portfolio"></a>
 </p>
 
 <p align="center">
