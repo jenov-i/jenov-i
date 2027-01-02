@@ -14,7 +14,7 @@
 
 **Technicien systèmes & réseaux** à Brazzaville (Congo). J'apprends mon métier en construisant : je monte des laboratoires virtualisés, je les casse, je les répare, et je documente chaque étape jusqu'à la preuve vérifiable — configuration, capture, journal.
 
-**53 projets publiés** dans [**sysadmin-lab**](https://github.com/jenov-i/sysadmin-lab) · **13 catégories** · **42 labs** détaillés sur [mon portfolio](https://jenov-i.github.io/portfolio-dandou/) · **Master 1 Cybersécurité** en cours
+**54 projets publiés** dans [**sysadmin-lab**](https://github.com/jenov-i/sysadmin-lab) · **13 catégories** · **43 labs** détaillés sur [mon portfolio](https://jenov-i.github.io/portfolio-dandou/) · **Master 1 Cybersécurité** en cours
 
 ## Ce que je sais faire
 
@@ -52,7 +52,7 @@ Extraits de [**sysadmin-lab**](https://github.com/jenov-i/sysadmin-lab), mon dé
 | [**Active Directory**](https://github.com/jenov-i/sysadmin-lab/tree/main/02-windows/60-installer-active-directory-avec-un-controleur-de-domaine-principal) | Contrôleur de domaine, GPO, jonction des postes | Windows Server 2022 |
 | [**Supervision Prometheus**](https://github.com/jenov-i/sysadmin-lab/tree/main/05-supervision/215-mettre-en-place-prometheus-et-node-exporter-sur-plusieurs-serveurs) | Métrologie et alertes sur plusieurs serveurs | Prometheus, node_exporter |
 
-**À côté du lab :** [loba](https://github.com/jenov-i/loba), messagerie auto-hébergée avec appels WebRTC (Node.js, Socket.IO, PeerJS, PostgreSQL, MinIO) · [portfolio](https://jenov-i.github.io/portfolio-dandou/) (42 labs et 11 projets).
+**À côté du lab :** [loba](https://github.com/jenov-i/loba), messagerie auto-hébergée avec appels WebRTC (Node.js, Socket.IO, PeerJS, PostgreSQL, MinIO) · [portfolio](https://jenov-i.github.io/portfolio-dandou/) (43 labs et 11 projets).
 
 ## Stack
 
